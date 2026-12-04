@@ -1,0 +1,4 @@
+﻿  chuongtrinh.cpp
+D:\onthic++\NguyenQuocVinh_DH05251621\NguyenQuocVinh_DH05251621\chuongtrinh.cpp(4,6): warning C4101: 'a': unreferenced local variable
+D:\onthic++\NguyenQuocVinh_DH05251621\NguyenQuocVinh_DH05251621\chuongtrinh.cpp(5,9): warning C4101: 'x': unreferenced local variable
+  NguyenQuocVinh_DH05251621.vcxproj -> D:\onthic++\NguyenQuocVinh_DH05251621\NguyenQuocVinh_DH05251621\x64\Debug\NguyenQuocVinh_DH05251621.exe
