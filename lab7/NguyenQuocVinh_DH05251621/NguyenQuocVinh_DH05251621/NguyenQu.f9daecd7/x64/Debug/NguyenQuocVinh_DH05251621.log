@@ -1,0 +1,9 @@
+﻿  caidat.cpp
+  chuongtrinh.cpp
+E:\lab7\NguyenQuocVinh_DH05251621\NguyenQuocVinh_DH05251621\caidat.cpp(69,25): error C2572: 'snt': redefinition of default argument: parameter 1
+      E:\lab7\NguyenQuocVinh_DH05251621\NguyenQuocVinh_DH05251621\thuvien.h(23,6):
+      see declaration of 'snt'
+  
+E:\lab7\NguyenQuocVinh_DH05251621\NguyenQuocVinh_DH05251621\caidat.cpp(76,18): error C1075: '{': no matching token found
+  thuvien.h
+  Generating Code...
